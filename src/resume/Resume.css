@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Hind:wght@400&family=IBM+Plex+Sans:wght@500;600;700&display=swap");
+
+.resume {
+  box-sizing: border-box;
+  max-width: 595px; /* A4 width */
+  margin: 0 auto;
+  padding: 34px 40px 28px;
+  background: #fff;
+  color: #777;
+  text-align: left;
+  letter-spacing: normal; /* template sets 0.18px on :root */
+  font: 10.5px/19px "Hind", sans-serif;
+}
+
+.resume h1,
+.resume h2,
+.resume h3 {
+  margin: 0;
+  color: #222;
+  font-family: "IBM Plex Sans", sans-serif;
+  letter-spacing: normal;
+}
+
+.resume h1 { font-size: 18px; line-height: 25px; font-weight: 600; }
+.resume h2 { font-size: 13px; line-height: 19px; font-weight: 600; }
+.resume h3 { font-size: 11px; line-height: 19px; font-weight: 500; }
+.resume p  { margin: 0; }
+
+.resume header {
+  text-align: center;
+  padding-bottom: 16px;
+}
+
+.resume header p { margin-top: 5px; }
+
+.resume-section {
+  padding: 14px 0 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* label on the left, content on the right */
+.resume-row {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+}
+
+.resume-entry { margin-top: 12px; }
+.resume-entry + .resume-entry { margin-top: 14px; }
+.resume .resume-description { margin-top: 6px; }
+
+.resume-period,
+.resume-level {
+  color: #999;
+  font-size: 10px;
+}
+
+.resume-skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 50px;
+  row-gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resume-skills li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 500px) {
+  .resume { padding: 24px 20px; }
+  .resume-row { grid-template-columns: 1fr; row-gap: 6px; }
+  .resume-skills { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rosemarie Soto",
+  "title": "Web-Designer",
+  "contact": {
+    "address": "2207 Beach Avenue, Los Angeles",
+    "email": "rosemariesoto@email.com",
+    "phone": "(914) 479-6342"
+  },
+  "profile": "Graphic designer with +8 years of experience in branding and print design. Skilled at Adobe Creative Suite (Photoshop, Illustrator, InDesign) as well as sketching and hand drawing. Supervised 23 print design projects that resulted in an increase of 32% in savings.",
+  "education": [
+    {
+      "start": "Nov 2005",
+      "end": "Sep 2010",
+      "title": "Los Angeles University",
+      "description": "Bachelor of Fine Arts in Graphic Design, GPA: 3.4/4.0"
+    },
+    {
+      "start": "Aug 2010",
+      "end": "Sep 2012",
+      "title": "New York University",
+      "description": "Master of Graphic Design, GPA: 3.8/4.0"
+    }
+  ],
+  "employment": [
+    {
+      "start": "Oct 2012",
+      "end": "Sep 2015",
+      "title": "UI Designer at Market Studios",
+      "description": "Successfully translated subject matter into concrete design for newsletters, promotional materials and sales collateral. Created design graphics for marketing and sales presentations, training videos and corporate websites."
+    },
+    {
+      "start": "Oct 2015",
+      "end": "Jan 2018",
+      "title": "Graphic Designer at FireWeb",
+      "description": "Created new design themes for marketing and collateral materials. Collaborated with creative team to design and produce computer-generated artwork for marketing and promotional materials."
+    },
+    {
+      "start": "Feb 2018",
+      "end": "Apr 2018",
+      "title": "Graphic Designer at 5Tech",
+      "description": "Developed numerous marketing programs (logos, brochures, newsletters, infographics, presentations, and advertisements) and guaranteed that they exceeded the expectations of our clients."
+    }
+  ],
+  "skills": [
+    { "name": "Figma", "level": "Expert" },
+    { "name": "HTML/CSS", "level": "Expert" },
+    { "name": "Sketch App", "level": "Expert" },
+    { "name": "Premiere Pro", "level": "Expert" },
+    { "name": "Adobe Photoshop", "level": "Expert" },
+    { "name": "After Effects", "level": "Expert" }
+  ]
+}
